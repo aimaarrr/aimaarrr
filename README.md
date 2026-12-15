@@ -32,7 +32,7 @@
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,sql,git,github,linux,windows,vscode&theme=dark" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=python,html,github,linux,windows,vscode&theme=dark" alt="Tecnologías" />
 
   <br/><br/>
 
