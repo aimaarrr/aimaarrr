@@ -13,7 +13,7 @@
   <img src="https://shields.io" alt="Portfolio"/>
 </a>
 <a href="https://linkedin.com">
-  <img src="https://shields.io" alt="LinkedIn"/>
+  <img src="https://shields.io"
 </a>
 
 
