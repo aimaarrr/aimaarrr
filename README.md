@@ -12,6 +12,9 @@
   <a href="https://aimaarrr.github.io/Portfolio-Aimar/">
     <img src="https://img.shields.io/badge/VER%20MI%20PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver mi portfolio"/>
   </a>
+  <a href="https://www.linkedin.com/in/aimar-canino-almeida-09134a31a/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visitar mi LinkedIn"/>
+  </a>
 
 </div>
 
