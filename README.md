@@ -9,12 +9,13 @@
     Apasionado por el desarrollo de software, la administración de sistemas, las redes y la inteligencia artificial.
   </p>
 
-  <a href="https://github.com/aimaarrr/Portfolio-Aimar">
+  <a href="https://github.com">
   <img src="https://shields.io" alt="Portfolio"/>
 </a>
 <a href="https://linkedin.com">
   <img src="https://shields.io" alt="LinkedIn"/>
 </a>
+
 
 
 </div>
