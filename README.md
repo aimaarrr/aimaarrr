@@ -9,12 +9,13 @@
     Apasionado por el desarrollo de software, la administración de sistemas, las redes y la inteligencia artificial.
   </p>
 
-  <a href="(https://www.linkedin.com/in/aimar-canino-almeida-09134a31a/)/">
-    <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="(https://www.linkedin.com/in/aimar-canino-almeida-09134a31a/)">
-    <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <a href="https://github.com/aimaarrr/Portfolio-Aimar">
+  <img src="https://shields.io" alt="Portfolio"/>
+</a>
+<a href="https://linkedin.com">
+  <img src="https://shields.io" alt="LinkedIn"/>
+</a>
+
 
 </div>
 
